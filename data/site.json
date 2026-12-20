@@ -1,0 +1,38 @@
+{
+  "_note": "Confirm visiting hours, fees and durations with the front desk before launch.",
+  "name": "Indian Institute of Languages",
+  "short": "IIL",
+  "phone": "+91 850-598-3380",
+  "whatsapp": "918505983380",
+  "email": "care@indianinstituteoflanguages.com",
+  "facebook": "https://www.facebook.com/61551825088726/",
+  "instagram": "https://www.instagram.com/iil_delhi/",
+  "address": [
+    "C-326, 1st Floor, near Union Bank of India",
+    "Okhla Head Main Market Road, Jamia Nagar",
+    "Okhla, Delhi 110025"
+  ],
+  "hours": "Call to confirm visiting hours",
+  "demoNote": "One free trial class. No payment, no obligation.",
+  "home": {
+    "heroEyebrow": "Language classes in Okhla, New Delhi",
+    "heroTitle": "Welcome to Indian Institute of Languages",
+    "heroLede": "Learn a language in our Okhla classroom or join online. Explore the levels, fees and syllabus, then try a free class.",
+    "aboutTitle": "Learn with Indian and native-speaking teachers.",
+    "aboutBody": "In one of our Spanish classes in Okhla, students explained why they wanted to visit Spain. They also answered questions about their favourite things, all in Spanish.\n\nIn English, we explore how a small change in wording can make a request more polite. Try saying “Send me the details” and then “Could you send me the details, please?” Which would you use with a new colleague?\n\nYou can study in a group or one-to-one, online or in Jamia Nagar. Bring a goal to your free demo and we’ll help you choose a starting level.",
+    "aboutQuote": "",
+    "whyTitle": "Why Choose Indian Institute of Languages?",
+    "whyBody": "Learning a foreign language is about more than memorising vocabulary and understanding grammar. It’s about feeling confident enough to join a conversation, connect with people from different cultures and explore new opportunities in education, travel and work. At IIL, we build lessons around the situations where you want to use the language.",
+    "contactTitle": "Come and see a class.",
+    "contactBody": "Find us on the first floor of C-326, near Union Bank of India in Jamia Nagar. Call ahead to arrange a classroom visit.",
+    "footerTagline": "Language classes in Okhla and online."
+  },
+  "heroImages": [
+    "/hero/1.webp",
+    "/hero/2.webp",
+    "/hero/3.webp",
+    "/hero/4.webp",
+    "/hero/5.webp",
+    "/hero/6.webp"
+  ]
+}

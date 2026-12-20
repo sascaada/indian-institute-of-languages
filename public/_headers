@@ -1,0 +1,16 @@
+/course-art/*
+  Cache-Control: public, max-age=2592000
+/hero/*
+  Cache-Control: public, max-age=2592000
+/reel-covers/*
+  Cache-Control: public, max-age=2592000
+/seal.svg
+  Cache-Control: public, max-age=2592000
+/iil-watermark.webp
+  Cache-Control: public, max-age=2592000
+/classroom-*.webp
+  Cache-Control: public, max-age=2592000
+/*.css
+  Cache-Control: public, max-age=86400
+/*.js
+  Cache-Control: public, max-age=86400

@@ -1,0 +1,6 @@
+staff.json
+staff.json.tmp
+.wrangler/
+node_modules/
+.dev.vars
+.env

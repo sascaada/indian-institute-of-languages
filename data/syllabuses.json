@@ -1,0 +1,119 @@
+{
+  "french": {
+    "A1": "Introduce yourself and order at a café.",
+    "A2": "Ask for directions and describe a past weekend.",
+    "B1": "Tell a story using different past tenses and practise a DELF-style conversation.",
+    "B2": "Defend an opinion in a discussion and write a structured argument.",
+    "C1": "Summarise contrasting sources and adapt your register to an audience."
+  },
+  "german": {
+    "A1": "Introduce yourself and place verbs in simple sentences.",
+    "A2": "Plan appointments and describe past activities.",
+    "B1": "Explain reasons with subordinate clauses and practise Goethe-style speaking tasks.",
+    "B2": "Compare viewpoints and write formal correspondence."
+  },
+  "spanish": {
+    "A1": "Introduce yourself and choose between ser and estar in simple descriptions.",
+    "A2": "Shop, make plans and describe a recent trip.",
+    "B1": "Narrate past events and sustain a DELE-style conversation.",
+    "B2": "Debate a proposal and practise the subjunctive in context."
+  },
+  "italian": {
+    "A1": "Order a meal and practise articles and pronunciation.",
+    "A2": "Arrange a visit and describe past events.",
+    "B1": "Tell a story and explain preferences.",
+    "B2": "Discuss cultural topics and support an opinion.",
+    "C1": "Summarise interviews and vary register.",
+    "C2": "Interpret nuance and refine extended speech and writing."
+  },
+  "portuguese": {
+    "A1": "Greet people and practise nasal vowels.",
+    "A2": "Make plans and describe daily routines.",
+    "B1": "Compare experiences and tell stories in the past.",
+    "B2": "Discuss a news item and support a viewpoint.",
+    "C1": "Synthesise sources and vary formal register.",
+    "C2": "Analyse idioms and edit complex texts."
+  },
+  "russian": {
+    "A1": "Read Cyrillic and introduce yourself.",
+    "A2": "Ask for directions and practise common case endings.",
+    "B1": "Relate events using verb aspect.",
+    "B2": "Compare arguments and write a formal request.",
+    "C1": "Interpret longer interviews and vary register.",
+    "C2": "Work with idiom, implication and complex prose."
+  },
+  "arabic": {
+    "A1": "Read joined letters and introduce yourself in Modern Standard Arabic.",
+    "A2": "Write a short message and describe family routines.",
+    "B1": "Follow a short report and retell events.",
+    "B2": "Compare news accounts and argue a point.",
+    "C1": "Summarise formal speeches and longer texts.",
+    "C2": "Analyse rhetorical choices and refine extended writing."
+  },
+  "turkish": {
+    "A1": "Introduce yourself and practise vowel harmony.",
+    "A2": "Use common case endings to ask about travel and shopping.",
+    "B1": "Retell an event and link ideas with suffixes.",
+    "B2": "Discuss current issues and justify a preference.",
+    "C1": "Interpret interviews and adjust formality.",
+    "C2": "Analyse implied meanings and refine long-form speech."
+  },
+  "english": {
+    "Beginner": "Ask and answer everyday questions.",
+    "Intermediate": "Retell events and clarify misunderstandings.",
+    "Advanced": "Explain complex ideas and adapt your tone."
+  },
+  "persian": {
+    "Beginner": "Read the Persian alphabet and exchange greetings.",
+    "Intermediate": "Describe past events and follow everyday dialogue.",
+    "Advanced": "Discuss longer texts and switch between conversational and formal usage."
+  },
+  "urdu": {
+    "Beginner": "Recognise Urdu letters and read short familiar words.",
+    "Intermediate": "Write connected sentences and hold everyday conversations.",
+    "Advanced": "Discuss texts and adapt vocabulary for formal situations."
+  },
+  "hindi": {
+    "Beginner": "Practise Devanagari and simple introductions.",
+    "Intermediate": "Describe past events and handle everyday conversations.",
+    "Advanced": "Discuss unfamiliar topics and compare formal and informal speech."
+  },
+  "uzbek": {
+    "Beginner": "Read the Latin alphabet and exchange greetings.",
+    "Intermediate": "Use case endings in travel and workplace conversations.",
+    "Advanced": "Explain opinions and write connected accounts."
+  },
+  "spoken-english": {
+    "Beginner": "Practise pronunciation and short everyday exchanges.",
+    "Intermediate": "Keep a conversation going and ask follow-up questions.",
+    "Advanced": "Respond spontaneously and speak at length with clearer pacing."
+  },
+  "japanese": {
+    "N5": "Read hiragana and katakana, recognise introductory kanji and introduce yourself.",
+    "N4": "Describe everyday events with connected sentences and follow short dialogues.",
+    "N3": "Read longer passages, interpret grammar in context and practise timed JLPT listening."
+  },
+  "korean": {
+    "Level 1": "Read Hangul and practise polite introductions.",
+    "Level 2": "Link sentences to describe routines and past events.",
+    "Level 3": "Interpret longer dialogues and practise TOPIK-style reading tasks."
+  },
+  "chinese": {
+    "HSK 1": "Practise tones and pinyin, recognise basic characters and exchange greetings.",
+    "HSK 2": "Ask about travel and shopping and follow short dialogues.",
+    "HSK 3": "Read connected passages and recount experiences using more complex sentences."
+  },
+  "ielts-toefl": {
+    "IELTS": "Practise listening and reading under time limits, structure written responses and develop spoken answers with feedback.",
+    "TOEFL iBT": "Build academic listening and reading skills, organise spoken and written responses and review mock-test performance."
+  },
+  "english-communication": {
+    "Intermediate": "Write clear workplace emails and contribute to meetings.",
+    "Advanced": "Deliver presentations, handle follow-up questions and practise interviews."
+  },
+  "personality-development": {
+    "Foundations": "Identify communication strengths and set a speaking goal.",
+    "Practice": "Practise posture, active listening and confident introductions.",
+    "Application": "Deliver a short presentation and respond to audience questions."
+  }
+}

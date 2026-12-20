@@ -1,0 +1,222 @@
+[
+  {
+    "id": "english",
+    "name": "English",
+    "native": "English",
+    "levels": "Beginner → Advanced",
+    "duration": "3 months per level",
+    "mode": "Group / 1-to-1",
+    "fee": "₹4,500 / level",
+    "note": "Speaking first, grammar where it helps.",
+    "active": true
+  },
+  {
+    "id": "french",
+    "name": "French",
+    "native": "Français",
+    "levels": "A1 → C1",
+    "duration": "3 months per level",
+    "mode": "Group / 1-to-1",
+    "fee": "₹5,000 / level",
+    "note": "Conversation-first classes with DELF practice.",
+    "active": true
+  },
+  {
+    "id": "german",
+    "name": "German",
+    "native": "Deutsch",
+    "levels": "A1 → B2",
+    "duration": "3 months per level",
+    "mode": "Group / 1-to-1",
+    "fee": "₹5,500 / level",
+    "note": "Goethe exam pattern; conversation from day one.",
+    "active": true
+  },
+  {
+    "id": "spanish",
+    "name": "Spanish",
+    "native": "Español",
+    "levels": "A1 → B2",
+    "duration": "3 months per level",
+    "mode": "Group / 1-to-1",
+    "fee": "₹5,000 / level",
+    "note": "DELE-focused drills and real conversation.",
+    "active": true
+  },
+  {
+    "id": "italian",
+    "name": "Italian",
+    "native": "Italiano",
+    "levels": "A1 → C2",
+    "duration": "Flexible batches",
+    "mode": "Group / 1-to-1",
+    "fee": "Ask at demo",
+    "note": "Conversation, culture and travel-ready Italian.",
+    "active": true
+  },
+  {
+    "id": "portuguese",
+    "name": "Portuguese",
+    "native": "Português",
+    "levels": "A1 → C2",
+    "duration": "Flexible batches",
+    "mode": "Group / 1-to-1",
+    "fee": "Ask at demo",
+    "note": "Everyday Portuguese with speaking practice.",
+    "active": true
+  },
+  {
+    "id": "russian",
+    "name": "Russian",
+    "native": "Русский",
+    "levels": "A1 → C2",
+    "duration": "Flexible batches",
+    "mode": "Group / 1-to-1",
+    "fee": "Ask at demo",
+    "note": "Cyrillic and speaking from the first class.",
+    "active": true
+  },
+  {
+    "id": "arabic",
+    "name": "Arabic",
+    "native": "العربية",
+    "levels": "A1 → C2",
+    "duration": "Flexible batches",
+    "mode": "Group / 1-to-1",
+    "fee": "Ask at demo",
+    "note": "Modern Standard Arabic with script practice.",
+    "active": true
+  },
+  {
+    "id": "persian",
+    "name": "Persian",
+    "native": "فارسی",
+    "levels": "Beginner → Advanced",
+    "duration": "Flexible batches",
+    "mode": "Group / 1-to-1",
+    "fee": "Ask at demo",
+    "note": "Farsi conversation, reading and script.",
+    "active": true
+  },
+  {
+    "id": "turkish",
+    "name": "Turkish",
+    "native": "Türkçe",
+    "levels": "A1 → C2",
+    "duration": "Flexible batches",
+    "mode": "Group / 1-to-1",
+    "fee": "Ask at demo",
+    "note": "Everyday Turkish with audio-first practice.",
+    "active": true
+  },
+  {
+    "id": "urdu",
+    "name": "Urdu",
+    "native": "اردو",
+    "levels": "Beginner → Advanced",
+    "duration": "Flexible batches",
+    "mode": "Group / 1-to-1",
+    "fee": "Ask at demo",
+    "note": "Reading, writing and everyday conversation.",
+    "active": true
+  },
+  {
+    "id": "hindi",
+    "name": "Hindi",
+    "native": "हिन्दी",
+    "levels": "Beginner → Advanced",
+    "duration": "Flexible batches",
+    "mode": "Group / 1-to-1",
+    "fee": "Ask at demo",
+    "note": "For heritage speakers and new learners.",
+    "active": true
+  },
+  {
+    "id": "uzbek",
+    "name": "Uzbek",
+    "native": "Oʻzbekcha",
+    "levels": "Beginner → Advanced",
+    "duration": "Flexible batches",
+    "mode": "Group / 1-to-1",
+    "fee": "Ask at demo",
+    "note": "Practical Uzbek for travel and work.",
+    "active": true
+  },
+  {
+    "id": "japanese",
+    "name": "Japanese",
+    "native": "日本語",
+    "levels": "N5 → N3",
+    "duration": "4 months per level",
+    "mode": "Group / 1-to-1",
+    "fee": "₹6,000 / level",
+    "note": "JLPT prep with kana and kanji practice.",
+    "active": true
+  },
+  {
+    "id": "korean",
+    "name": "Korean",
+    "native": "한국어",
+    "levels": "Level 1 → 3",
+    "duration": "4 months per level",
+    "mode": "Group / 1-to-1",
+    "fee": "₹6,000 / level",
+    "note": "TOPIK practice; Hangul from the first class.",
+    "active": true
+  },
+  {
+    "id": "chinese",
+    "name": "Chinese",
+    "native": "中文",
+    "levels": "HSK 1 → 3",
+    "duration": "4 months per level",
+    "mode": "Group / 1-to-1",
+    "fee": "₹6,000 / level",
+    "note": "Tones and characters, spoken first.",
+    "active": true
+  },
+  {
+    "id": "ielts-toefl",
+    "name": "IELTS / TOEFL",
+    "native": "Exam prep",
+    "levels": "IELTS 5.5+ / TOEFL iBT",
+    "duration": "8–10 weeks",
+    "mode": "Group / 1-to-1",
+    "fee": "₹8,000 / course",
+    "note": "Mock tests with band-wise feedback.",
+    "active": true
+  },
+  {
+    "id": "spoken-english",
+    "name": "Spoken English",
+    "native": "",
+    "levels": "Beginner → Advanced",
+    "duration": "Flexible batches",
+    "mode": "Group / 1-to-1",
+    "fee": "Ask at demo",
+    "note": "Fluency, pronunciation and everyday confidence.",
+    "active": true
+  },
+  {
+    "id": "english-communication",
+    "name": "English Communication",
+    "native": "",
+    "levels": "Intermediate → Advanced",
+    "duration": "Flexible batches",
+    "mode": "Group / 1-to-1",
+    "fee": "Ask at demo",
+    "note": "Workplace writing, presentations and interviews.",
+    "active": true
+  },
+  {
+    "id": "personality-development",
+    "name": "Personality Development",
+    "native": "",
+    "levels": "All levels",
+    "duration": "Flexible batches",
+    "mode": "Group",
+    "fee": "Ask at demo",
+    "note": "Confidence, body language and public speaking.",
+    "active": true
+  }
+]

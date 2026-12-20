@@ -1,0 +1,12 @@
+{
+  "name":"iil-okhla",
+  "private":true,
+  "engines":{"node":">=24"},
+  "scripts":{
+    "predeploy":"node prepare-reels.mjs",
+    "predev":"node prepare-reels.mjs",
+    "deploy":"npx --yes wrangler@4 deploy",
+    "dev":"npx --yes wrangler@4 dev",
+    "test":"node --test test/site.test.cjs"
+  }
+}
